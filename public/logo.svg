@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+  <defs>
+    <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a5f;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0d9488;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  <!-- Ledger book icon -->
+  <rect x="15" y="22" width="44" height="56" rx="4" fill="url(#lg)" opacity="0.15"/>
+  <rect x="20" y="28" width="34" height="44" rx="2" fill="url(#lg)"/>
+  <line x1="27" y1="38" x2="47" y2="38" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="27" y1="46" x2="47" y2="46" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="27" y1="54" x2="41" y2="54" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="27" y1="62" x2="44" y2="62" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <!-- Checkmark -->
+  <circle cx="58" cy="74" r="12" fill="#0d9488"/>
+  <polyline points="52,74 56,78 64,70" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Text -->
+  <text x="80" y="54" font-family="Geist, sans-serif" font-size="28" font-weight="700" fill="#1e3a5f">Ledger</text>
+  <text x="176" y="54" font-family="Geist, sans-serif" font-size="28" font-weight="300" fill="#0d9488">Pro</text>
+  <text x="82" y="74" font-family="Geist, sans-serif" font-size="12" font-weight="500" fill="#64748b" letter-spacing="3">BOOKKEEPING</text>
+</svg>
